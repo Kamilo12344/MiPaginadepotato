@@ -1,0 +1,133 @@
+/* 1. CONFIGURACIÓN DEL CUERPO (Fondo y Letra) */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f0f2f5; /* Gris claro de fondo */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 2. ENCABEZADO (La parte oscura de arriba) */
+header {
+    background-color: #2c3e50; /* Azul oscuro */
+    width: 100%;
+    padding: 60px 0;
+    text-align: center;
+    color: white;
+}
+
+.titulo-principal {
+    font-size: 4.5rem; /* Título muy grande */
+    margin: 0 0 20px 0;
+    font-weight: 800;
+}
+
+/* 3. EL BUSCADOR Y SU BOTÓN VERDE */
+.contenedor-buscador {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.buscador {
+    width: 100%;
+    max-width: 400px;
+    padding: 15px 25px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.boton-lupa {
+    background-color: #2ecc71; /* Verde */
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton-lupa:hover {
+    background-color: #27ae60;
+    transform: scale(1.05);
+}
+
+/* 4. LAS TARJETAS DE INFORMACIÓN (Cuadros blancos) */
+main {
+    width: 100%;
+    max-width: 700px;
+    padding: 40px 20px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+}
+
+.tarjeta h2 {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.tarjeta p {
+    color: #7f8c8d;
+    font-size: 1.2rem;
+}
+
+/* 5. EL BOTÓN ROJO CONFIDENCIAL */
+.boton-confidencial {
+    background-color: #ff0000; /* Rojo */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.boton-confidencial:hover {
+    background-color: #ff3737;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgb(255, 86, 86);
+}
+
+/* --- ESTO ES LO NUEVO --- */
+.tarjeta {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    margin-top: 20px;
+    display: none; /* <--- Esto hace que NO salgan al inicio */
+}
+
+/* Esta tarjeta SIEMPRE se verá (la de bienvenida) */
+.tarjeta-inicio {
+    display: block !important; 
+}
+
+.boton-confidencial {
+    background-color: #ff0000;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}

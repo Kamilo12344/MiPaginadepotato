@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    
+</div>
+    <link rel="stylesheet" href="potato.css">
+</head>
+<body>
+    
+
+    <header>
+        <h1 class="titulo-principal">Potato Web</h1>
+        <form id="miBuscadorForm" class="contenedor-buscador">
+            <input type="text" id="inputBusqueda" placeholder="Busca aquí..." class="buscador">
+        </form>
+    </header>
+
+
+
+    <main>
+
+           <div class="tarjeta">    
+             <h2>Ganancias</h2>      
+             <h2>0</h2>    
+     </div>
+ 
+         <div class="tarjeta">    
+             <h2>Potato</h2>      
+             <p>Somos millonarios, solo no busques Ganancias</p> 
+            
+        </div>
+
+        <div class="tarjeta">
+            <h2>Hola</h2>
+            <p>Saludame también :(</p>
+        </div>
+    </main>
+
+     <div class="tarjeta">    
+             <h2>Minecraft</h2>      
+             <p>El mejor juego del mundo</p>    
+     </div>
+
+     <div class="tarjeta">    
+             <h2>Real Madrid</h2>      
+             <p>El mejor equipo del mundo</p>    
+     </div>
+
+     <div class="tarjeta">    
+             <h2>Barcelona</h2>      
+             <p>El peor equipo del mundo</p>    
+     </div>
+
+     <div class="tarjeta">    
+             <h2>Stumble Guys</h2>      
+             <p>Un jueguito</p>    
+     </div>
+
+
+
+     <div class="tarjeta">    
+             <h2>Jose Antonio</h2>      
+             <p>El mejor inversor del mundo (Invirtió 300)</p>    
+     </div>
+
+
+
+
+    <main>
+     <div class="tarjeta">    
+             <h2>Trabajadores</h2>      
+             <p>Nadie</p>    
+     </div>
+
+ <div class="tarjeta">    
+             <h2>Kamilo</h2>      
+             <p>Es alguien</p>    
+     </div>
+
+     <div class="tarjeta">    
+             <h2>Amanda</h2>      
+             <p>Un ser Humano</p>    
+     </div>
+
+     <div class="tarjeta">    
+             <h2>Francisco Landaeta</h2>      
+             <p>Alguien/p>    
+     </div>
+
+     <div class="tarjeta">    
+             <h2>Mathias</h2>      
+             <p>Un ser Humano que vive en la tierra</p>    
+     </div>
+
+<div class="tarjeta">    
+             <h2>Lorenzo Mayo</h2>      
+             <p>Alguien que vive en la tierra</p>    
+     </div>
+
+     <div class="tarjeta">    
+             <h2>Chatgpt</h2>      
+             <p>Una IA que va a apoderarse de los humanos</p>
+               https://chatgpt.com/    
+     </div>
+
+     <div class="tarjeta">    
+             <h2>Chat</h2>      
+             <p>Lugar para Conversar</p>    
+     </div>
+
+     <div class="tarjeta">    
+             <h2>Papa</h2>      
+             <p>Comida</p>  
+             <img src="https://ellips.com/es/wp-content/uploads/sites/3/2023/09/Potato_mesh.png" alt="Foto de Papa">  
+     </div>
+
+     <div class="tarjeta">
+            <h2>Juegos</h2>
+        </div>
+
+                    <div class="tarjeta">
+            <h2>Información de Potato</h2>
+
+<a href="Información que nadie debería saber.pdf" download="Información que nadie debería saber.pdf">
+        <button type="button" class="boton-confidencial">No tocar, Información confidencial</button>
+    </a>
+</div>
+
+</button>
+    
+
+    <script>
+        const form = document.getElementById('miBuscadorForm');
+        const input = document.getElementById('inputBusqueda');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const busqueda = input.value.toLowerCase();
+            const tarjetas = document.querySelectorAll('.tarjeta');
+
+            tarjetas.forEach(t => {
+                const contenido = t.textContent.toLowerCase();
+                t.style.display = contenido.includes(busqueda) ? "block" : "none";
+            });
+        });
+    </script>
+
+
+<script>
+    // 1. Lógica del Buscador
+    const formulario = document.getElementById('miBuscadorForm');
+    const inputBusqueda = document.getElementById('inputBusqueda');
+
+    formulario.addEventListener('submit', function(event) {
+        event.preventDefault(); // Evita que la página se recargue
+        
+        const termino = inputBusqueda.value.toLowerCase().trim();
+        const tarjetas = document.querySelectorAll('.tarjeta');
+
+        tarjetas.forEach(tarjeta => {
+            const contenido = tarjeta.textContent.toLowerCase();
+            
+            // Si coincide lo que escribiste, se muestra. Si no, se oculta.
+            if (contenido.includes(termino)) {
+                tarjeta.style.display = "block";
+            } else {
+                tarjeta.style.display = "none";
+            }
+        });
+    });
+
+    // 2. Lógica del Botón Rojo (Función que llamamos con onclick)
+    function mensajeSecreto() {
+        alert("¡ADVERTENCIA! 🥔 Accediendo a datos encriptados...");
+        // Si quieres que te mande a otra web, usa la línea de abajo:
+        // window.location.href = "https://www.google.com"; 
+    }
+</script>
+
+
+</body>
+</html>
+
+
+
